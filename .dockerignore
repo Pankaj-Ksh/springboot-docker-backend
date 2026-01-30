@@ -1,0 +1,15 @@
+# Build output
+target/
+
+# Git
+.git*
+
+# Maven wrapper
+.mvn*
+mvnw
+mvnw.cmd
+
+# Docs & editor config
+HELP.md
+.vscode/
+.idea/
